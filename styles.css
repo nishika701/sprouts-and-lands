@@ -597,7 +597,7 @@ img {
 
 .character-stage {
   position: relative;
-  min-height: 350px;
+  min-height: 380px;
   border-radius: var(--radius-md);
   overflow: hidden;
   border: 3px solid var(--wood-dark);
@@ -656,7 +656,7 @@ img {
 .stage-sprite-wrap {
   position: relative;
   z-index: 3;
-  margin: auto auto 4.75rem;
+  margin: 4.75rem auto 2.75rem;
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -686,7 +686,7 @@ img {
 }
 
 .stage-sprite.flipped {
-  transform: scaleX(-1);
+  scale: -1 1;
 }
 
 .stage-sprite.cheering {
